@@ -1,0 +1,15 @@
+{
+  "name": "yaml-parse-benchmark",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Parse benchmark of YAML parsers for Node.js: node:formats/yaml, js-yaml, yaml, rapidyaml and igname",
+  "license": "MIT",
+  "scripts": {
+    "build": "./build.sh",
+    "bench": "node --experimental-yaml --no-warnings bench.js"
+  },
+  "dependencies": {
+    "js-yaml": "^5.5.0",
+    "yaml": "^2.9.1"
+  }
+}
